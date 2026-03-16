@@ -87,6 +87,10 @@ Flujo sugerido:
 3. Promover `develop` hacia `preproduction` cuando pase revision.
 4. Promover `preproduction` hacia `production` para liberacion.
 
+Guia detallada de colaboracion:
+
+- Ver [CONTRIBUTING.md](c:/Users/USUARIO/Desktop/inicio/Trabajo%20de%20Grado/system_ips/CONTRIBUTING.md)
+
 ## Comandos utiles
 
 Levantar entorno:
